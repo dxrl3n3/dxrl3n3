@@ -3,7 +3,7 @@
 I'm a passionate developer and Computer Science student building practical web applications and projects that solve real-world problems.
 
 - 🌱 I’m always learning new technologies to improve my skills (full-stack web development, JavaScript, backend technologies, and REST APIs)
-- 🛠️ Focused on **web development**, **problem-solving**, and **StrathCafe**
+- 🛠️ Focused on **web development**, **problem-solving**, and **real-world problems**
 - 🤝 Looking to collaborate on web development projects, open-source contributions, and software solutions
 - 💬 Feel free to ask me about **HTML**, **CSS**, **JavaScript**, **Git/GitHub**, or my CS journey
 - 📫 Reach me at: nyabokedarlene18@gmail.com
